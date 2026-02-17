@@ -22,8 +22,8 @@ Desarrollador Full Stack especializado en JavaScript,React,Python. Con conocimie
 
 ### 📚 Education:
 
-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPRdkYvNI8E24DKmA4zUCDKSyFDSdhAvJ2cA&s" width="20" height="20"/>  **2026**: Full Stack Developer, **4Geeks Academy**, Spain
+- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPRdkYvNI8E24DKmA4zUCDKSyFDSdhAvJ2cA&s" width="20" height="20"/>  **2026**: Full Stack Developer, **4Geeks Academy**, España
 
 ### 🌍 Languages:
-- Spanish – Native
-- Portuguese – B2
+- Español – Nativo
+- Portugues – B2
